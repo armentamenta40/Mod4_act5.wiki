@@ -1,0 +1,1 @@
+En este código lo que se hace es entrar al desktop, donde se indica que version del juego es, su nombre y se pone la imagen de referencia del ícono, para posteriormente igual ubicar el ejecutable, el tipo y desde donde se va a ejecutar.
